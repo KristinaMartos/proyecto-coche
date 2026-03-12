@@ -1,0 +1,404 @@
+body{
+    width: 1440px;
+    height: 6168px;
+    opacity: 1;
+    padding-top: 2px;
+
+}
+header{
+    background-color: #EEEEEE;
+    width: auto;
+    height: 50px;
+    opacity: 1;
+}
+nav{
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+    height: 50px;
+    opacity: 1;
+}
+.logo-merce{
+    width: 30;
+    height: 30;
+    opacity: 1;
+}
+nav a{
+    text-decoration: none;
+    color: black;
+    font-family: 'Arial', sans-serif;
+    font-size: 14px;
+    margin-left: 20px;
+    cursor: pointer;
+    opacity: 1;
+}
+.buttons{
+    margin-left: auto;
+    display: flex;
+    gap: 15px;
+    border-radius: 100%;
+}
+.New-Mercedes{
+    position: relative;
+    width: 100%;
+    height: auto;
+}
+.img-merce{
+    width: 100%;
+    display: block;
+}
+.texto-New{
+    position: absolute;
+    top: 20%;
+    left: 5%;
+    color: #FFFFFF;
+    z-index: 10;
+}
+.texto-New h1{
+    font-size: 2.5rem;
+    margin: 0;
+}
+.texto-New h5{
+    font-size: 1.2rem;
+    font-weight: 300;
+    margin: 0;
+}
+:root{
+    --color-fondo: #D9D9D9;
+    --espacio: 20px;
+}
+.product-grid{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap:var(--espacio);
+    padding: 20px;
+}
+.card{
+    background-color: var(--color-fondo);
+    padding: 20px;
+    border-radius: 15px;
+}
+/*intenté descargar los assed de figma y no funcionaba
+Opto por ponerle el color a cada boton */
+.b-white{
+    background-color: #C5C5C5;
+}
+.b-red{
+    background-color: #B20000;
+}
+.b-blue{
+    background-color: #0010A1;
+}
+.b-black{
+    background-color: #000000;
+}
+.b-yellow{
+    background-color: #E2C324;
+}
+.granate{
+    background-color: #A10000;
+}
+.card img{
+    width: 576.97px;
+    height: 347px;
+    opacity: 1;
+}
+.botones{
+    width: 210px;
+    height: 40px;
+    opacity: 1;
+    border-radius: 40px;
+}
+.botones button{
+    width: 33px;
+    height: 33px;
+    opacity: 1;
+    border-radius: 9999px;
+    border-width: 2px;
+    border: white;
+    cursor: pointer;
+    margin: 5px;
+}
+.botones button:hover{
+    width: 40px;
+    height: 40px;
+    min-width: 40px;
+    min-height: 40px;
+    opacity: 1;
+    padding: 2px;
+    border-radius: 20px;
+    box-shadow: 0px 0px 1px 1px #000000;
+
+}
+.m-botones{
+    width: 100.19px;
+    height: 45px;
+    min-width: 64px;
+    opacity: 1;
+    padding-top: 12px;
+    padding-right: 23.7px;
+    padding-bottom: 12px;
+    padding-left: 22.5px;
+    border-radius: 45px;
+
+}
+.m-botones button{
+    width: 100.19px;
+    height: 45px;
+    min-width: 64px;
+    opacity: 1;
+    padding-top: 12px;
+    padding-right: 23.7px;
+    padding-bottom: 12px;
+    padding-left: 22.5px;
+    border-radius: 45px;
+}
+#Find{
+    width: auto;
+    height: 350px;
+    opacity: 1;
+
+}
+.h2 h2{
+    font-family: Abhaya Libre;
+    font-weight: 300px;
+    font-style: Regular;
+    font-size: 90px;
+    line-height: 70px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+}
+.Find p{
+    font-family: ABeeZee;
+    font-weight: 400px;
+    font-style: Regular;
+    font-size: 24px;
+    line-height: 23px;
+    letter-spacing: 0%;
+}
+#Stores img{
+    width: 1440px;
+    height: 793px;
+    opacity: 1;
+}
+.div1{
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    padding: 20px 0;
+}
+.div2{
+    width: 540px;
+    height: 470px;
+    justify-content: space-between;
+    background-color: #D9D9D9;
+    opacity: 1;
+    padding-top: 40px;
+    padding-right: 30px;
+    padding-bottom: 40px;
+    padding-left: 30px;
+    border-radius: 8px;
+
+}
+.div2 img{
+    width: 480PX;
+    height: 295.625px;
+    justify-content: space-between;
+    opacity: 1;
+    padding: 10px;
+
+}
+.div2 h2{
+    width: 105px;
+    height: 30px;
+    opacity: 1;
+
+}
+.div2 div{
+    width: 480px;
+    height: 80px;
+    justify-content: space-between;
+    opacity: 1;
+    padding-top: 35px;
+}
+.div2 span{
+    width: 480px;
+    height: 45px;
+    opacity: 1;
+    gap: 0.01px;
+    padding-right: 288.02px;
+}
+.div2 a{
+    width: 100px;
+    height: 45px;
+    min-width: 64px;
+    opacity: 1;
+    padding-top: 12px;
+    padding-right: 23.7px;
+    padding-bottom: 12px;
+    padding-left: 22.5px;
+    border-radius: 45px;
+    background-color: white;
+    color: black;
+    font-weight: bold;
+    text-decoration: none;
+}
+#Maybach{
+    width: 1440px;
+    height: 816px;
+    opacity: 1;
+}
+.der{
+    float: right;
+}
+.der div{
+    width: 635.29px;
+    height: 635px;
+    opacity: 1;
+}
+.der img{
+    width: 636px;
+    height: 635px;
+    opacity: 1;
+    gap: 10px;
+    padding: 10px;
+}
+.izq{
+    width: 720.03px;
+    height: 299px;
+    opacity: 1;
+    padding-right: 127.07px;
+    margin: 150px;
+
+}
+.izq article{
+    width: 461px;
+    height: 299px;
+    opacity: 1;
+}
+.izq h4{
+    font-family: ABeeZee;
+    font-weight: 300px;
+    font-style: Regular;
+    font-size: 50px;
+    line-height: 50px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+}
+.izq p{
+    font-family: ABeeZee;
+    font-weight: 400px;
+    font-style: Regular;
+    font-size: 14px;
+    line-height: 21px;
+    letter-spacing: 0%;
+    vertical-align: middle;
+}
+.izq .butt{
+    width: 91.12px;
+    height: 66px;
+    opacity: 1;
+    padding-top: 29px;
+}
+.izq button{
+    width: 91.12px;
+    height: 37px;
+    opacity: 1;
+    padding-top: 11px;
+    padding-right: 1px;
+    padding-bottom: 11px;
+    padding-left: 1px;
+    border-radius: 80px;
+    border-width: 1px;
+    border: none;
+}
+footer{
+    background-color: #000000;
+    color: white;
+    width: 1440px;
+    height: 949px;
+    opacity: 1; 
+}
+:root{
+    --dark-bg: #000000;
+    --gray-bg: #333333;
+    --white: #ffffff;
+}
+.footer{
+    background-color: var(--dark-bg);
+    color: var(--white);
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+.footer-background{
+    background-color: var(--gray-bg);
+    padding: 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.footer-background button{
+    background: var(--white);
+    border: none;
+    border-radius: 30px;
+    padding: 15px 30px;
+    cursor: pointer;
+}
+.footer-email{
+    padding: 60px 20px;
+    text-align: center;
+}
+.news{
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+}
+.news input{
+    background:transparent;
+    border: 1px solid var(--white);
+    border-radius: 30px 0 0 30px;
+    padding: 15px 25px;
+    color: white;
+    width: 300px;
+}
+.news button{
+    background: var(--white);
+    border: none;
+    border-radius: 0 30px 30px 0;
+    padding: 15px 30px;
+    cursor: pointer;
+}
+.footer-nav{
+    display: flex;
+    justify-content: space-around;
+    padding: 40px 10%;
+    border-top: 1px solid #222;
+}
+.nav-colum h3{
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+.nav-colum li{
+    margin-bottom: 10px;
+    color: #ccc;
+    cursor: pointer;
+}
+.nav-ul li{
+    list-style: none;
+}
+.back-to-top{
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    background: white;
+    color: black;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
