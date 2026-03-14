@@ -1,3 +1,8 @@
+:root{
+    --dark-bg: #000000;
+    --gray-bg: #333333;
+    --white: #ffffff;
+}
 body{
     width: 1440px;
     height: 6168px;
@@ -58,7 +63,7 @@ nav a{
     font-size: 2.5rem;
     margin: 0;
 }
-.texto-New h5{
+.texto-New h2{
     font-size: 1.2rem;
     font-weight: 300;
     margin: 0;
@@ -159,7 +164,7 @@ Opto por ponerle el color a cada boton */
     opacity: 1;
 
 }
-.h2 h2{
+.h1 h1{
     font-family: Abhaya Libre;
     font-weight: 300px;
     font-style: Regular;
@@ -208,7 +213,7 @@ Opto por ponerle el color a cada boton */
     padding: 10px;
 
 }
-.div2 h2{
+.div2 h1{
     width: 105px;
     height: 30px;
     opacity: 1;
@@ -276,7 +281,7 @@ Opto por ponerle el color a cada boton */
     height: 299px;
     opacity: 1;
 }
-.izq h4{
+.izq h1{
     font-family: ABeeZee;
     font-weight: 300px;
     font-style: Regular;
@@ -319,11 +324,7 @@ footer{
     height: 949px;
     opacity: 1; 
 }
-:root{
-    --dark-bg: #000000;
-    --gray-bg: #333333;
-    --white: #ffffff;
-}
+
 .footer{
     background-color: var(--dark-bg);
     color: var(--white);
